@@ -2,7 +2,7 @@
 
 This repository provides the official implementation of the paper "Anyattack: Towards Large-scale Self-supervised Adversarial Attacks on Vision-language Models" Our method demonstrates high effectiveness across a wide range of commercial Vision-Language Models (VLMs).
 
-[**arXiv**](https://arxiv.org/abs/2410.05346) | [**Project Page**](https://jiamingzhang94.github.io/anyattack/) | [**HuggingFace**](https://huggingface.co/Jiaming94/anyattack)
+[**arXiv**](https://arxiv.org/abs/2410.05346) | [**Project Page**](https://jiamingzhang94.github.io/anyattack/) | [**HuggingFace**](https://huggingface.co/jiamingzz/anyattack)
 
 
 ![Example Results](example.jpg)
@@ -32,8 +32,12 @@ This repository provides the official implementation of the paper "Anyattack: To
 
 ### Step 2: Download Checkpoints and JSON Files
 
-- Download pretrained models and configuration files from [OneDrive](https://gohkust-my.sharepoint.com/:u:/g/personal/jmzhang_ust_hk/EdoO5KyVBH1FhPVr1kSYWh0B61oR9MYN9_EYmrCFBKnLsQ?e=IfkDmh).
-- Place the downloaded files in the project root directory.
+- Download the pretrained checkpoints (`checkpoints/`) and JSON files (`json/`) from [Hugging Face](https://huggingface.co/jiamingzz/anyattack) into the project root:
+
+  ```bash
+  pip install -U huggingface_hub
+  hf download jiamingzz/anyattack --include "checkpoints/*" --include "json/*" --include config.json --local-dir .
+  ```
 - **Note**: If you're unsure which weight file to use for your specific task or dataset, we recommend starting with `coco_cos.pt`.
 
 ### Step 3 (Optional): Training and Fine-tuning
